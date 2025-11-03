@@ -1,2 +1,2 @@
 # Assignment
-Trial
+Class module export
